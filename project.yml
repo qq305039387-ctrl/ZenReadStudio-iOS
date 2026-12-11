@@ -8,9 +8,9 @@ settings:
   base:
     SWIFT_VERSION: "5.9"
     TARGETED_DEVICE_FAMILY: "1"
-    PRODUCT_NAME: "静阅Studio"
-    MARKETING_VERSION: "1.0.0"
-    CURRENT_PROJECT_VERSION: "1"
+    PRODUCT_NAME: "ZenReadStudio"
+    MARKETING_VERSION: "1.0.1"
+    CURRENT_PROJECT_VERSION: "2"
 targets:
   ZenReadStudio:
     type: application
