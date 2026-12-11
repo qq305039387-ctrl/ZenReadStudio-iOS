@@ -26,6 +26,8 @@ targets:
       path: Sources/Info.plist
       properties:
         CFBundleDisplayName: 静阅 Studio
+        CFBundleShortVersionString: "1.0.1"
+        CFBundleVersion: "2"
         UILaunchScreen:
           UIColorName: ""
         UIBackgroundModes:
